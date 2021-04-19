@@ -1,1 +1,2 @@
 Welcome to the javasharing.github.io wiki!
+[工作原理](https://github.com/dnflove962789/javasharing.github.io/wiki/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%BA%95%E5%B1%82%E5%B7%A5%E4%BD%9C%E7%90%86%E8%A7%A3)
